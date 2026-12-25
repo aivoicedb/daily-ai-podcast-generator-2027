@@ -1,0 +1,10 @@
+{
+  "name": "daily-ai-podcast-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn news feeds into a two-host podcast episode with ElevenLabs v4 dialogue.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test.mjs" }
+}
