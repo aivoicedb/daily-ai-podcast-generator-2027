@@ -47,7 +47,7 @@ You get `episode.mp3`. If a request fails, run the same command again. Finished 
 
 To change a voice, edit its ID and speed in `hosts.json`. You can rename hosts or add more. [Compare 17 voices by speed](https://aivoicedb.com/voices).
 
-If your show uses an older default voice such as Brian or Sarah, it stops working on December 31, 2026. [Find its replacement](https://aivoicedb.com/dec-31).
+If your show uses an older default voice such as Brian or Sarah, it expires on December 31, 2026. [Find its replacement](https://aivoicedb.com/dec-31).
 
 ## Run it every day
 
