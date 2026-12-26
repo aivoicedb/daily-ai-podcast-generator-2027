@@ -51,7 +51,7 @@ If your show uses an older default voice such as Brian or Sarah, it expires on D
 
 ## Run it every day
 
-Use cron, Task Scheduler or a private CI job to run `write.mjs` each morning. We suggest you read the script before you run `generate.mjs --make`.
+Use cron, Task Scheduler or a private CI job to run `write.mjs` each morning. We suggest you read the script before you run `node generate.mjs episode.json --make`.
 
 ## What is tested
 
