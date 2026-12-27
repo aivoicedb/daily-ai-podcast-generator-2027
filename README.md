@@ -42,10 +42,10 @@ You get `episode.mp3`. If a request fails, run the same command again. Finished 
 
 | Host | Voice ID | Measured speed |
 | --- | --- | --- |
-| [Noah](https://aivoicedb.com/voices/noah) | `eZm9vdjYgL9PZKtf7XMM` | 186 words a minute |
+| [Miles](https://aivoicedb.com/voices/miles) | `vSjOBQp24DUB2COr2xI9` | 212 words a minute |
 | [Marcus](https://aivoicedb.com/voices/marcus) | `egdQA558M1sKeWXK6DIf` | 206 words a minute |
 
-To change a voice, edit its ID and speed in `hosts.json`. You can rename hosts or add more. [Compare 17 voices by speed](https://aivoicedb.com/voices).
+To change a voice, edit its ID and speed in `hosts.json`. You can rename hosts or add more. [Compare 16 voices by speed](https://aivoicedb.com/voices).
 
 If your show uses an older default voice such as Brian or Sarah, it expires on December 31, 2026. [Find its replacement](https://aivoicedb.com/dec-31).
 
