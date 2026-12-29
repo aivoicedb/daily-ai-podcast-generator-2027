@@ -42,8 +42,10 @@ You get `episode.mp3`. If a request fails, run the same command again. Finished 
 
 | Host | Voice ID | Measured speed |
 | --- | --- | --- |
-| [Miles](https://aivoicedb.com/voices/miles) | `vSjOBQp24DUB2COr2xI9` | 212 words a minute |
+| [Colby](https://aivoicedb.com/voices/colby) | `XXxEgZQUteXm4aqJs5PQ` | 177 words a minute |
 | [Marcus](https://aivoicedb.com/voices/marcus) | `egdQA558M1sKeWXK6DIf` | 206 words a minute |
+
+Colby has a warm Southern accent and Marcus is brisk, so listeners can tell the hosts apart. Both use 2x credits on ElevenLabs, though this can vary by plan, and we earn more when you use them. For a host at the standard rate, try [Miles](https://aivoicedb.com/voices/miles), `vSjOBQp24DUB2COr2xI9`, at 212 words a minute.
 
 To change a voice, edit its ID and speed in `hosts.json`. You can rename hosts or add more. [Compare 16 voices by speed](https://aivoicedb.com/voices).
 
