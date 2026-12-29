@@ -19,6 +19,10 @@ try {
   const { characters, minutes } = estimate(lines, hosts);
   for (const [name, host] of Object.entries(hosts)) console.log(`${name}: ${host.voice}, ${host.wpm} words a minute`);
   console.log(`About ${minutes.toFixed(1)} minutes, ${characters} characters, ${requests.length} request${requests.length === 1 ? '' : 's'}.`);
+  // Marcus, Colby, Tim Hook and Nathan have a custom rate. The multiplier can vary by plan.
+  const double = ['egdQA558M1sKeWXK6DIf', 'XXxEgZQUteXm4aqJs5PQ', 'apOzcbHULxCnvWfHPd41', 'g2W4HAjKvdW93AmsjsOx'];
+  const names = Object.entries(hosts).filter(([, host]) => double.includes(host.voice_id)).map(([name]) => name);
+  if (names.length) console.log(`Voices that use 2x credits, though that can vary by plan: ${names.join(', ')}.`);
 
   if (!make) {
     console.log('Nothing was sent. Add --make to create the audio with your ElevenLabs credits.');
