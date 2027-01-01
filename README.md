@@ -49,7 +49,7 @@ Colby has a warm Southern accent and Marcus is brisk, so listeners can tell the 
 
 To change a voice, edit its ID and speed in `hosts.json`. You can rename hosts or add more. [Compare 16 voices by speed](https://aivoicedb.com/voices).
 
-If your show uses an older default voice such as Brian or Sarah, it expires on December 31, 2026. [Find its replacement](https://aivoicedb.com/dec-31).
+If your show uses an older default voice such as Brian or Sarah, ElevenLabs set a December 31, 2026 expiry date for it. [Find its replacement](https://aivoicedb.com/dec-31).
 
 ## Run it every day
 
@@ -58,6 +58,8 @@ Use cron, Task Scheduler or a private CI job to run `write.mjs` each morning. We
 ## What is tested
 
 `npm test` runs the whole flow against fake servers on your computer. It covers feeds, long scripts, failed requests and missing keys. We have not published audio samples from this kit.
+
+To choose other hosts, see [voices for podcasts](https://aivoicedb.com/guides/podcasts-and-ai-companions).
 
 Text in feeds belongs to its publishers. Use feeds you have the right to use, and say that the voices are AI.
 
